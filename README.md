@@ -19,6 +19,11 @@ I design and build production ontologies, enterprise knowledge graphs, semantic 
 - **Content Metadata & AI Verification (Global media & tech):** Neuro-symbolic NLI + Fuzzy-OWL verification auditing millions of LLM-extracted assertions (85% reduction in manual QA review).
 - **Operations Knowledge Engine (OBDA):** Declarative SQL-to-RDF mappings exposing 8,000+ live records for SPARQL querying and W3C SHACL conflict checks with zero database migration.
 
+## Public Reproducible Experiments & Writing
+
+- **[bfo-definitions-llm-experiment](https://github.com/cdcc-jpg/bfo-definitions-llm-experiment):** Reproducible BFO 2020 (ISO/IEC 21838-2), OWL 2 RL, and SPARQL 1.1 ablation study testing how Aristotelian `S = G + D` definitions vs. casual definitions affect symbolic reasoners, local MLX LLMs, and frontier models.
+- **[Where Definitions Lead AI Astray (leurn.co)](https://www.leurn.co/post/where-definitions-lead-ai-astray):** Full practitioner walkthrough of the Consignment FX-204 experiment, OWL disjointness clashes, and prompt-ordering findings.
+
 ## Links & Verification
 
 - **Consultancy:** [leurn.co](https://www.leurn.co) · [Ontology & Knowledge Engineering Services](https://www.leurn.co/knowledge-engineering) · [About](https://www.leurn.co/about)
